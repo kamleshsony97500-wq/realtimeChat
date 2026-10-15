@@ -15,7 +15,7 @@ const port = process.env.PORT || 5000
 
 // const app =express() // convert socket io server comes from socket.js
 app.use(cors({
-    origin:"https://realtimechat-3slw.onrender.com",
+    origin:"https://chat.kamleshdev.com",
     credentials:true
 }))
 app.use(express.json()); // ✅ required to read JSON body
